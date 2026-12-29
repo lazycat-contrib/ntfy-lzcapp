@@ -9,8 +9,8 @@ application:
 services:
   ntfy:
     # binwiederhier/ntfy:v2.24.0
-    # upstream: docker.io/binwiederhier/ntfy:v2.39.0
-    image: registry.lazycat.cloud/czyt/binwiederhier/ntfy:5e22110939978654
+    # upstream: docker.io/binwiederhier/ntfy:v2.40.0
+    image: registry.lazycat.cloud/czyt/binwiederhier/ntfy:b7f49a857022026c
     environment:
       - TZ={{.U.tz}}
     command: serve
